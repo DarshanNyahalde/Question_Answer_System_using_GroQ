@@ -1,4 +1,5 @@
 
+
 import streamlit as st
 
 from dotenv import load_dotenv
@@ -7,7 +8,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_community.document_loaders import PyPDFDirectoryLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_chroma import Chroma
-from langchain_community.embeddings import OllamaEmbeddings
+from langchain_ollama import OllamaEmbeddings
 from langchain_classic.chains import create_retrieval_chain
 from langchain_classic.chains.combine_documents import create_stuff_documents_chain
 
@@ -113,5 +114,8 @@ if st.button("Answer"):
                         st.write("-----------------------------------")
 
     else:
+
+        st.warning("Please enter a query.")
+
 
         st.warning("Please enter a query.")

@@ -10,3 +10,4 @@ pypdf
 langchain-chroma
 chromadb
 sentence-transformers
+langchain-huggingface

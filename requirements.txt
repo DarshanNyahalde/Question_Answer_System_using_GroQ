@@ -1,0 +1,10 @@
+langchain-openai
+langchain
+python-dotenv
+langchain-community
+langchain-core
+streamlit
+langchain-ollama
+langchain-groq
+faiss-cpu
+pypdf

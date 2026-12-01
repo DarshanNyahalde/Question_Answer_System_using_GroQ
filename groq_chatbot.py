@@ -14,7 +14,10 @@ from langchain_classic.chains.combine_documents import create_stuff_documents_ch
 
 load_dotenv()
 
-model = ChatGroq(model="openai/gpt-oss-20b")
+model = ChatGroq(
+    model="openai/gpt-oss-20b",
+    groq_api_key=st.secrets["GROQ_API_KEY"]
+)
 
 prompt = ChatPromptTemplate.from_template(
     """Answer from the following context only.

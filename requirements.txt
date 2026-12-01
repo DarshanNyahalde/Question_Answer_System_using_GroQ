@@ -6,5 +6,6 @@ langchain-core
 streamlit
 langchain-ollama
 langchain-groq
-faiss-cpu
 pypdf
+langchain-chroma
+chromadb
